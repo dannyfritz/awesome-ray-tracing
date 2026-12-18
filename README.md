@@ -96,6 +96,7 @@ PR's welcome!
 - 📖 [Introduction to Acceleration Structures - *Scratchapixel*](https://www.scratchapixel.com/lessons/advanced-rendering/introduction-acceleration-structure/bounding-volume)
 - 📖 [PBRT Chater 4 Primitives and Intersection Acceleration - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration.html)
 - 📖 [Dynamic BVH - (2019) *Erin Catto*](https://box2d.org/files/ErinCatto_DynamicBVH_Full.pdf)
+- 💾 [Interactive BVH Construction and Traversal Visualizer - *BlenderAPI*](https://blenderapi.com/render-glossary/engines/bounding-volume-hierarchy)
 - 📺 [How to Make 3D Fractals](https://www.youtube.com/watch?v=svLzmFuSBhk)
 
 ## BxDF
