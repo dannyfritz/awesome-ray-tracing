@@ -226,7 +226,7 @@ PR's welcome!
 
 ### Intel Embree
 
-- 💾 [Intel Embree - _Intel_](https://www.embree.org/)
+- 📖 [Intel Embree - _Intel_](https://www.embree.org/)
 - 📖 [Getting Started with Embree: API Example - _Intel_](https://www.embree.org/api.html)
 - 💾 [Embree Tutorials and Examples - _Intel_](https://github.com/RenderKit/embree/tree/master/tutorials)
 
@@ -247,7 +247,7 @@ PR's welcome!
 
 ### NVIDIA OptiX
 
-- 💾 [NVIDIA OptiX - _Nvidia_](https://developer.nvidia.com/rtx/ray-tracing/optix)
+- 📖 [NVIDIA OptiX - _Nvidia_](https://developer.nvidia.com/rtx/ray-tracing/optix)
 - 💾 [OptiX SDK - _Nvidia_](https://github.com/NVIDIA/optix-sdk)
 - 💾 [OWL: OptiX Wrappers Library - _Nvidia_](https://github.com/NVIDIA/owl)
 - 📖 [Ray Tracing The Next Week in OptiX - (2018) _João Vítor Silva_](https://joaovbs96.github.io/posts/next-week/)
