@@ -60,7 +60,7 @@ PR's welcome!
 - 📖 [Some Techniques for Shading Machine Renderings of Solids - (1968) *Arthur Appel*](http://graphics.stanford.edu/courses/Appel.pdf)
 - 📖 [An Improved Illumination Model for Shaded Display - (1979) *Turner Whitted*](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.156.1534)
 - 📖 [The Rendering Equation - (1986) *James T. Kajiya*](http://www.dca.fee.unicamp.br/~leopini/DISCIPLINAS/IA725/ia725-12010/kajiya-SIG86-p143.pdf)
-- 📖 [Robust Monte Carlo Methods for Light Transport Simulation (1997) - *Eric Veach*](https://graphics.stanford.edu/papers/veach_thesis/)
+- 📖 [Robust Monte Carlo Methods for Light Transport Simulation - (1997) *Eric Veach*](https://graphics.stanford.edu/papers/veach_thesis/)
 - 📖 [Global Illumination Compendium - (2003) *Philip Dutré*](https://people.cs.kuleuven.be/~philip.dutre/GI/TotalCompendium.pdf)
 
 
@@ -94,7 +94,7 @@ PR's welcome!
 - 📖 [Realtime Rendering Object/Object Intersection Page - (2019) *Eric Haines*](http://www.realtimerendering.com/intersections.html)
 - 📖 [ERIT: A Collection of Efficient and Reliable Intersection Tests - (1998) *Martin Held*](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.49.9172&rep=rep1&type=pdf)
 - 📖 [Introduction to Acceleration Structures - *Scratchapixel*](https://www.scratchapixel.com/lessons/advanced-rendering/introduction-acceleration-structure/bounding-volume)
-- 📖 [PBRT Chater 4 Primitives and Intersection Acceleration - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration.html)
+- 📖 [PBRT Chapter 4 Primitives and Intersection Acceleration - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration.html)
 - 📖 [Dynamic BVH - (2019) *Erin Catto*](https://box2d.org/files/ErinCatto_DynamicBVH_Full.pdf)
 - 📺 [How to Make 3D Fractals](https://www.youtube.com/watch?v=svLzmFuSBhk)
 
@@ -120,8 +120,8 @@ PR's welcome!
 - 📖 [PBRT Chapter 7 - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Sampling_and_Reconstruction.html)
 - 📖 [Generating Random Points in a Sphere - (2018) *Karthik Karanth*](https://karthikkaranth.me/blog/generating-random-points-in-a-sphere/)
 - 📖 [Robust Monte Carlo Methods Chapters 2, 9, & 11 - (1997) *Eric Veach*](https://graphics.stanford.edu/papers/veach_thesis/)
-- 📖 [Flavors of Sampling in Ray Tracing  - (2018) *Peter Shirley*](http://psgraphics.blogspot.com/2018/10/flavors-of-sampling-in-ray-tracing.html)
-- 📺 [Continuous Multiple Importance Sampling - SIGGRAPH 2020 - (2020) *Rex West, Iliyan Georgiev , Adrien Gruson , Toshiya Hachisuka*](https://youtu.be/dxFSwplfdpk)
+- 📖 [Flavors of Sampling in Ray Tracing - (2018) *Peter Shirley*](http://psgraphics.blogspot.com/2018/10/flavors-of-sampling-in-ray-tracing.html)
+- 📺 [Continuous Multiple Importance Sampling - SIGGRAPH 2020 - (2020) *Rex West, Iliyan Georgiev, Adrien Gruson, Toshiya Hachisuka*](https://youtu.be/dxFSwplfdpk)
 - 📖 [Position-Free Monte Carlo Simulation for Arbitrary Layered BSDFs - (2018) *Yu Guo, Miloš Hašan, Shuang Zhao*](https://shuangz.com/projects/layered-sa18/)
 - 📖 [Monte Carlo Integration - *Anders Lindqvist*](https://www.breakin.se/mc-intro/)
 - 📖 [Monte Carlo Integration Explanation in 1D - (2018) *Alan Wolfe*](https://blog.demofox.org/2018/06/12/monte-carlo-integration-explanation-in-1d/)
@@ -168,7 +168,7 @@ PR's welcome!
 
 - 📖 [Graphics Programming Weekly - *Jendrik Illner*](https://www.jendrikillner.com/post/)
 
-## API's
+## APIs
 
 - [Vulkan Ray Tracing](https://www.khronos.org/blog/ray-tracing-in-vulkan)
 - [Nvidia RTX](https://developer.nvidia.com/rtx)
@@ -192,7 +192,7 @@ PR's welcome!
 
 ### Microsoft DirectX Raytracing (DXR)
 
-- 📺📖 [Introducion to DirectX Raytracing - (2018) *Chris Wyman, Shawn Hargreaves, Peter Shirley, Colin Barré-Brisebois*](http://intro-to-dxr.cwyman.org/)
+- 📺📖 [Introduction to DirectX Raytracing - (2018) *Chris Wyman, Shawn Hargreaves, Peter Shirley, Colin Barré-Brisebois*](http://intro-to-dxr.cwyman.org/)
 - 📖 [DX12 Ray Tracing Tutorials - (2018) *Martin-Karl Lefrançois and Pascal Gautron*](https://news.developer.nvidia.com/dx12-raytracing-tutorials/)
 - 💾 [DXRPathTracer](https://github.com/TheRealMJP/DXRPathTracer)
 - 📺 [Real-Time Ray Tracing for Interactive Global Illumination Workflows in Frostbite - (2018) *Sebastien Hillaire, Charles de Rousiers, Diede Apers and Petter Edblom*](https://devblogs.nvidia.com/video-real-time-ray-tracing-workflows-frostbite/)
