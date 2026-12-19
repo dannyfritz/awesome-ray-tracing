@@ -3,14 +3,7 @@
 A curated list of ray tracing resources.
 PR's welcome!
 
-<img src="assets/recursive-raytrace-sphere.png" alt="Recursive ray traced sphere" width="200">
-<img src="assets/glasses.png" alt="Ray traced glass objects" width="200">
-<img src="assets/ray-traced-steel-balls.jpg" alt="Ray traced steel balls" width="200">
-<img src="assets/global-illumination.jpg" alt="Global illumination render" width="200">
-<img src="assets/alex-exterior.jpg" alt="Architectural ray tracing render" width="200">
-<img src="assets/path-tracing.png" alt="Path traced scene" width="200">
-<img src="assets/glass-ochem.png" alt="Glass render" width="200">
-<img src="assets/glas-1000-enery.jpg" alt="Glass render" width="200">
+<img src="assets/recursive-raytrace-sphere.png" alt="Recursive ray traced sphere" width="200"> <img src="assets/glasses.png" alt="Ray traced glass objects" width="200"> <img src="assets/ray-traced-steel-balls.jpg" alt="Ray traced steel balls" width="200"> <img src="assets/global-illumination.jpg" alt="Global illumination render" width="200"> <img src="assets/alex-exterior.jpg" alt="Architectural ray tracing render" width="200"> <img src="assets/path-tracing.png" alt="Path traced scene" width="200"> <img src="assets/glass-ochem.png" alt="Glass render" width="200"> <img src="assets/glas-1000-enery.jpg" alt="Glass render" width="200">
 
 ## Table of Contents
 
@@ -117,8 +110,7 @@ PR's welcome!
 
 ## Ray Casting
 
-<img src="assets/ray-triangle.png" alt="Ray triangle intersection" width="200">
-<img src="assets/bounding-volume-hierarchy.png" alt="Bounding volume hierarchy example" width="200">
+<img src="assets/ray-triangle.png" alt="Ray triangle intersection" width="200"> <img src="assets/bounding-volume-hierarchy.png" alt="Bounding volume hierarchy example" width="200">
 
 - 📖 [Ray-Triangle Intersection: Geometric Solution - _Scratchapixel_](https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-rendering-a-triangle/ray-triangle-intersection-geometric-solution)
 - 📖 [Realtime Rendering Object/Object Intersection Page - (2019) _Eric Haines_](http://www.realtimerendering.com/intersections.html)
@@ -202,8 +194,7 @@ PR's welcome!
 
 ## Reference Scenes
 
-<img src="assets/cornell-box.png" alt="Cornell box" width="200">
-<img src="assets/stanford-bunny.png" alt="Stanford bunny" width="200">
+<img src="assets/cornell-box.png" alt="Cornell box" width="200"> <img src="assets/stanford-bunny.png" alt="Stanford bunny" width="200">
 
 - 💾 [Intel Samples Library](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html)
 - 💾 [KhronosGroup glTF Samples](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main)
