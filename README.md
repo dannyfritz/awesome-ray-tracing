@@ -55,9 +55,9 @@ PR's welcome!
 - 📖 [Ray Tracing Resources Page - (2018) _Tomas Akenine-Möller, Eric Haines, Naty Hoffman, Angelo Pesce, Michał Iwanicki, and Sébastien Hillaire_](http://www.realtimerendering.com/raytracing.html)
 - 📖 [An Introduction to Ray Tracing - (1991) _Andrew Glassner_](http://www.realtimerendering.com/raytracing/An-Introduction-to-Ray-Tracing-The-Morgan-Kaufmann-Series-in-Computer-Graphics-.pdf)
 - 📖 [Physically Based Rendering Book (PBR) - (2018) _Matt Pharr, Wenzel Jakob, and Greg Humphreys_](http://www.pbr-book.org/)
-- 📖 [Ray Tracing in One Weekend - (2016) _Peter Shirley_](http://in1weekend.blogspot.com/2016/01/ray-tracing-in-one-weekend.html)
-  - 📖 [Ray Tracing: The Next Week - (2016) _Peter Shirley_](http://in1weekend.blogspot.com/2016/01/ray-tracing-second-weekend.html)
-  - 📖 [Ray Tracing: The Rest of Your Life - (2016) _Peter Shirley_](http://in1weekend.blogspot.com/2016/03/ray-tracing-rest-of-your-life.html)
+- 📖 [Ray Tracing in One Weekend - (2016) _Peter Shirley_](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+  - 📖 [Ray Tracing: The Next Week - (2016) _Peter Shirley_](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
+  - 📖 [Ray Tracing: The Rest of Your Life - (2016) _Peter Shirley_](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
 - 📺 [An Explanation of the Rendering Equation - (2019) _Eric Arnebäck_](https://www.youtube.com/watch?v=eo_MTI-d28s)
 - 📺 [Ray Marching for Dummies! - (2018) _Martijn Steinrucken_](https://www.youtube.com/watch?v=PGtv-dBi2wE)
 - 📺 [Rendering / Ray Tracing Course - (2017) _TU Wien_](https://www.youtube.com/playlist?list=PLujxSBD-JXgnGmsn7gEyN28P1DnRZG7qi)
@@ -175,12 +175,12 @@ PR's welcome!
 
 ## APIs
 
-- [Vulkan Ray Tracing](https://www.khronos.org/blog/ray-tracing-in-vulkan)
-- [Nvidia RTX](https://developer.nvidia.com/rtx)
+- [AMD Radeon-Rays](https://gpuopen.com/radeon-rays/)
+- [Intel Embree](https://www.embree.org/)
 - [Microsoft DirectX Raytracing (DXR)](https://blogs.msdn.microsoft.com/directx/2018/03/19/announcing-microsoft-directx-raytracing/)
 - [Nvidia OptiX](https://developer.nvidia.com/optix)
-- [AMD Radeon-Rays](https://gpuopen.com/radeon-rays/)
-- [Intel Embree](http://embree.github.io/)
+- [Nvidia RTX](https://developer.nvidia.com/rtx)
+- [Vulkan Ray Tracing](https://www.khronos.org/blog/ray-tracing-in-vulkan)
 
 ### Vulkan Ray Tracing
 
