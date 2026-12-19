@@ -3,7 +3,6 @@
 A curated list of ray tracing resources.
 PR's welcome!
 
-
 ![Recursive ray traced sphere](assets/recursive-raytrace-sphere.png)
 ![Ray traced glass objects](assets/glasses.png)
 ![Ray traced steel balls](assets/ray-traced-steel-balls.jpg)
@@ -28,12 +27,12 @@ PR's welcome!
 - [Realtime](#realtime)
 - [Reference Scenes](#reference-scenes)
 - [News](#news)
-- [API's](#apis)
+- [APIs](#apis)
   - [Vulkan Ray Tracing](#vulkan-ray-tracing)
   - [Nvidia RTX](#nvidia-rtx)
   - [Microsoft DirectX Raytracing (DXR)](#microsoft-directx-raytracing-dxr)
   - [Nvidia OptiX](#nvidia-optix)
-  
+
 ## Legend
 
 | Icon | Meaning |
@@ -121,7 +120,7 @@ PR's welcome!
 - 📖 [A Multi-Faceted Exploration Part 1 - (2018) *Stephen Hill*](https://blog.selfshadow.com/2018/05/13/multi-faceted-part-1/)
   - 📖 [A Multi-Faceted Exploration Part 2 - (2018) *Stephen Hill*](https://blog.selfshadow.com/2018/06/04/multi-faceted-part-2/)
   - 📖 [A Multi-Faceted Exploration Part 3 - (2018) *Stephen Hill*](https://blog.selfshadow.com/2018/08/05/multi-faceted-part-3/)
-  
+
 ## Sampling Methods
 
 ![Hammersley set in 2D](assets/hammersley-set-2d.png)
@@ -172,7 +171,6 @@ PR's welcome!
 - 💾 [ORCA: Open Research Content Archive](https://developer.nvidia.com/orca)
 - 💾 [Disney Data Sets](https://www.disneyanimation.com/data-sets/)
 - 💾 [University of Utah: Utah Teapot](https://graphics.cs.utah.edu/teapot/)
-- 
 
 ## News
 
