@@ -65,8 +65,8 @@ PR's welcome!
 ## Iconic Publications
 
 - 📖 [Some Techniques for Shading Machine Renderings of Solids - (1968) *Arthur Appel*](http://graphics.stanford.edu/courses/Appel.pdf)
-- 📖 [An Improved Illumination Model for Shaded Display - (1979) *Turner Whitted*](https://my.eng.utah.edu/~cs6965/papers/p343-whitted.pdf)
-- 📖 [The Rendering Equation - (1986) *James T. Kajiya*](https://my.eng.utah.edu/~cs6965/papers/renderingequation.pdf)
+- 📖 [An Improved Illumination Model for Shaded Display - (1979) *Turner Whitted*](https://dl.acm.org/doi/10.1145/358876.358882)
+- 📖 [The Rendering Equation - (1986) *James T. Kajiya*](https://dl.acm.org/doi/10.1145/15922.15902)
 - 📖 [Robust Monte Carlo Methods for Light Transport Simulation - (1997) *Eric Veach*](https://graphics.stanford.edu/papers/veach_thesis/)
 - 📖 [Global Illumination Compendium - (2003) *Philip Dutré*](https://people.cs.kuleuven.be/~philip.dutre/GI/TotalCompendium.pdf)
 
@@ -100,7 +100,6 @@ PR's welcome!
 
 - 📖 [Ray-Triangle Intersection: Geometric Solution - *Scratchapixel*](https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-rendering-a-triangle/ray-triangle-intersection-geometric-solution)
 - 📖 [Realtime Rendering Object/Object Intersection Page - (2019) *Eric Haines*](http://www.realtimerendering.com/intersections.html)
-<!-- - 📖 [ERIT: A Collection of Efficient and Reliable Intersection Tests - (1998) *Martin Held*](https://doi.org/10.1080/10867651.1997.10487482) -->
 - 📖 [Introduction to Acceleration Structures - *Scratchapixel*](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-acceleration-structure/bounding-volume.html)
 - 📖 [PBRT Chapter 4 Primitives and Intersection Acceleration - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Primitives_and_Intersection_Acceleration.html)
 - 📖 [Dynamic BVH - (2019) *Erin Catto*](https://box2d.org/files/ErinCatto_DynamicBVH_Full.pdf)
@@ -206,7 +205,7 @@ PR's welcome!
 
 ### Nvidia OptiX
 
-- 📖 [Introduction to OptiX - (2017) *Nvidia*](http://on-demand.gputechconf.com/gtc/2017/presentation/s7455-martin-stich-optix.pdf)
+- 📖 [How to Get Started with OptiX 7 - (2019) *Nvidia*](https://devblogs.nvidia.com/how-to-get-started-with-optix-7/)
 - 📖 [OptiX QuickStart - *Nvidia*](https://docs.nvidia.com/gameworks/content/gameworkslibrary/optix/optix_quickstart.htm)
 - 📖 [Ray Tracing The Next Week in OptiX - (2018) *João Vítor Silva*](https://joaovbs96.github.io/posts/next-week/)
   - 📖 [Ray Tracing The Rest of Your Life in OptiX - (2019) *João Vítor Silva*](https://joaovbs96.github.io/posts/rest-life/)
