@@ -1,9 +1,17 @@
-# Awesome Ray Tracing [![CC0 License](http://i.creativecommons.org/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
+# Awesome Ray Tracing [![CC0 License](assets/cc0-badge.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 A curated list of ray tracing resources.
 PR's welcome!
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Recursive_raytrace_of_a_sphere.png/240px-Recursive_raytrace_of_a_sphere.png" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Glasses_800_edit.png/320px-Glasses_800_edit.png" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Ray-traced_steel_balls.jpg/320px-Ray-traced_steel_balls.jpg" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Global_illumination.JPG" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Alexexterior2.jpg" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Path_tracing_001.png/240px-Path_tracing_001.png" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Glass_ochem.png/640px-Glass_ochem.png" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Glas-1000-enery.jpg/320px-Glas-1000-enery.jpg" height="200">
+
+![Recursive ray traced sphere](assets/recursive-raytrace-sphere.png)
+![Ray traced glass objects](assets/glasses.png)
+![Ray traced steel balls](assets/ray-traced-steel-balls.jpg)
+![Global illumination render](assets/global-illumination.jpg)
+![Architectural ray tracing render](assets/alex-exterior.jpg)
+![Path traced scene](assets/path-tracing.png)
+![Glass render](assets/glass-ochem.png)
+![Glass render](assets/glas-1000-enery.jpg)
 
 ## Table of Contents
 
@@ -40,7 +48,7 @@ PR's welcome!
 
 ## What is Ray Tracing?
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Ray_trace_diagram.svg/320px-Ray_trace_diagram.svg.png" height="200">
+![Ray tracing diagram](assets/ray-trace-diagram.png)
 
 - 📺 [Ray Tracing Essentials - (2020) *Eric Haines*](https://www.youtube.com/playlist?list=PL5B692fm6--sgm8Uiava0IIvUojjFOCSR)
 - 📺 [Disney's Practical Guide to Path Tracing - (2016) *Disney*](https://youtu.be/frLwRLS_ZR0)
@@ -79,7 +87,7 @@ PR's welcome!
 
 ## Math
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Inner-product-angle.svg/320px-Inner-product-angle.svg.png" height="200">
+![Inner product angle](assets/inner-product-angle.png)
 
 - 📖 [PBRT Chapter 2 Geometry and Transformations - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Geometry_and_Transformations.html)
 - 📖 [PBRT Chapter 3 Shapes - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Shapes.html)
@@ -88,7 +96,8 @@ PR's welcome!
 
 ## Ray Casting
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Ray_triangle.png" height="150"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Example_of_bounding_volume_hierarchy.svg/320px-Example_of_bounding_volume_hierarchy.svg.png" height="150">
+![Ray triangle intersection](assets/ray-triangle.png)
+![Bounding volume hierarchy example](assets/bounding-volume-hierarchy.png)
 
 - 📖 [Ray-Triangle Intersection: Geometric Solution - *Scratchapixel*](https://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-rendering-a-triangle/ray-triangle-intersection-geometric-solution)
 - 📖 [Realtime Rendering Object/Object Intersection Page - (2019) *Eric Haines*](http://www.realtimerendering.com/intersections.html)
@@ -100,7 +109,7 @@ PR's welcome!
 
 ## BxDF
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/BSDF05_800.png" height="200">
+![Bidirectional scattering distribution function](assets/bsdf.png)
 
 - 📖 [PBRT Chapter 5.6 Surface Reflection - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Color_and_Radiometry/Surface_Reflection.html)
 - 📖 [PBRT Chapter 8 Reflection Models - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Reflection_Models.html)
@@ -115,7 +124,7 @@ PR's welcome!
   
 ## Sampling Methods
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Hammersley_set_2D.svg/289px-Hammersley_set_2D.svg.png" height="200">
+![Hammersley set in 2D](assets/hammersley-set-2d.png)
 
 - 📖 [PBRT Chapter 7 - (2018) *Matt Pharr, Wenzel Jakob, and Greg Humphreys*](http://www.pbr-book.org/3ed-2018/Sampling_and_Reconstruction.html)
 - 📖 [Generating Random Points in a Sphere - (2018) *Karthik Karanth*](https://karthikkaranth.me/blog/generating-random-points-in-a-sphere/)
@@ -133,7 +142,7 @@ PR's welcome!
 
 ## Denoising, Filtering, and Reconstruction
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Noise_salt_and_pepper.png" height="200">
+![Salt and pepper noise](assets/noise-salt-and-pepper.png)
 
 - 📺 [RTX Coffee Break: Ray Tracing and Denoising - (2018) *Edward Lu*](https://news.developer.nvidia.com/rtx-coffee-break-ray-tracing-and-denoising/)
 - 📺 [RTX Coffee Break: Ray Traced Reflections and Denoising - (2018) *Edward Lu*](https://news.developer.nvidia.com/rtx-coffee-break-ray-traced-reflections-and-denoising-952-minutes/)
@@ -152,7 +161,8 @@ PR's welcome!
 
 ## Reference Scenes
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Cornell_box.png" height="200"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Stanford_Bunny.stl/320px-Stanford_Bunny.stl.png" height="200">
+![Cornell box](assets/cornell-box.png)
+![Stanford bunny](assets/stanford-bunny.png)
 
 - 💾 [Intel Samples Library](https://www.intel.com/content/www/us/en/developer/topic-technology/graphics-research/samples.html)
 - 💾 [KhronosGroup glTF Samples](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main)
