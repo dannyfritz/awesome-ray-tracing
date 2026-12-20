@@ -94,6 +94,8 @@ PR's welcome!
 - 📖 [Microfacet-based Normal Mapping for Robust Monte Carlo Path Tracing - (2017) _Vincent Schüssler, Eric Heitz, Johannes Hanika, Carsten Dachsbacher_](https://jo.dreggn.org/home/2017_normalmap.pdf)
 - 📖 [Practical Path Guiding for Efficient Light-Transport Simulation - (2017) _Thomas Müller, Markus Gross, and Jan Novák_](https://doi.org/10.1111/cgf.13227)
 
+- 💾 [MoonRay - DreamWorks Animation](https://github.com/dreamworksanimation/openmoonray) - Production path-traced renderer.
+
 ## Photon Mapping
 
 - 📖 [Photon Mapping - _Zack Waters_](https://web.cs.wpi.edu/~emmanuel/courses/cs563/write_ups/zackw/photon_mapping/PhotonMapping.html)
