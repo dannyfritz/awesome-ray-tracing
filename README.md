@@ -94,8 +94,6 @@ PR's welcome!
 - 📖 [Microfacet-based Normal Mapping for Robust Monte Carlo Path Tracing - (2017) _Vincent Schüssler, Eric Heitz, Johannes Hanika, Carsten Dachsbacher_](https://jo.dreggn.org/home/2017_normalmap.pdf)
 - 📖 [Practical Path Guiding for Efficient Light-Transport Simulation - (2017) _Thomas Müller, Markus Gross, and Jan Novák_](https://doi.org/10.1111/cgf.13227)
 
-- 💾 [MoonRay - DreamWorks Animation](https://github.com/dreamworksanimation/openmoonray) - Production path-traced renderer.
-
 ## Photon Mapping
 
 - 📖 [Photon Mapping - _Zack Waters_](https://web.cs.wpi.edu/~emmanuel/courses/cs563/write_ups/zackw/photon_mapping/PhotonMapping.html)
@@ -206,6 +204,14 @@ PR's welcome!
 - 💾 [ORCA: Open Research Content Archive](https://developer.nvidia.com/orca)
 - 💾 [Disney Data Sets](https://www.disneyanimation.com/data-sets/)
 - 💾 [University of Utah: Utah Teapot](https://graphics.cs.utah.edu/teapot/)
+
+## Reference Software
+
+- 💾 [Cycles - _Blender_](https://docs.blender.org/manual/en/latest/render/cycles/index.html)
+- 💾 [MoonRay - _DreamWorks Animation_](https://github.com/dreamworksanimation/openmoonray)
+- 💾 [LuxCoreRender](https://luxcorerender.org/)
+- 💾 [Appleseed](https://appleseedhq.net/)
+- 💾 [Mitsuba](https://www.mitsuba-renderer.org/)
 
 ## News
 
