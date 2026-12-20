@@ -205,6 +205,14 @@ PR's welcome!
 - 💾 [Disney Data Sets](https://www.disneyanimation.com/data-sets/)
 - 💾 [University of Utah: Utah Teapot](https://graphics.cs.utah.edu/teapot/)
 
+## Reference Software
+
+- 💾 [Cycles - _Blender_](https://docs.blender.org/manual/en/latest/render/cycles/index.html)
+- 💾 [MoonRay - _DreamWorks Animation_](https://github.com/dreamworksanimation/openmoonray)
+- 💾 [LuxCoreRender](https://luxcorerender.org/)
+- 💾 [Appleseed](https://appleseedhq.net/)
+- 💾 [Mitsuba](https://www.mitsuba-renderer.org/)
+
 ## News
 
 - 📖 [Graphics Programming Weekly - _Jendrik Illner_](https://www.jendrikillner.com/post/)
